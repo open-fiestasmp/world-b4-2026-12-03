@@ -1,27 +1,29 @@
 # FiestaSMP world before the 27 Nov restore
 
-This repo is being made to keep a copy of the damaged world before it is replaced with the latest available restore point, `snapshot-2026-11-27-5`.
+This repo keeps the damaged map before FiestaSMP is restored from the latest available clean restore point, `snapshot-2026-11-27-5`.
 
 ## What happened
 
 FiestaSMP suffered severe griefing. The server owner reports hacked clients were used, and the server logs record destructive commands run with OP access. The logs do not establish a console breach. A CoreProtect rollback was attempted but stopped after 12 of 652 chunks; the map was still damaged.
 
-Before the restore, we stopped the main server cleanly and saved the world files. This archive is the damaged pre-restore state, not a clean map.
+The main server was stopped cleanly and its saved world files were copied here before rollback. This is the damaged pre-restore world, not a clean map.
 
 ## Capture
 
 - Saved and stopped: 3 December 2026, 12:21 IST
-- Source: the four world directories on the Oracle main server
+- Archive upload completed: 2026-12-03 16:27:10 IST
 - Directories: `world/`, `world_nether/`, `world_the_end/`, and `maintenance/`
-- The world saves include player data, statistics, advancements, region, entity, and POI data where present.
-- This capture was made after an emergency lag cleanup removed the extreme cow population from three entity chunks. The original entity-region file and three original external entity-chunk files are also kept under `recovery/pre-lag-cleanup/` so that pre-cleanup data is preserved separately.
+- Includes 37,802 files totaling 80,529,947,457 bytes (about 80.53 GB), plus the four pre-lag-cleanup entity files under `recovery/pre-lag-cleanup/`.
+- World data includes player data, statistics, advancements, region, entity, and POI files where present.
+- This capture followed an emergency lag cleanup that removed an extreme cow population from three entity chunks. The original entity region and three external entity-chunk files are also preserved separately.
+- The repository excludes server configuration, plugins, credentials, API keys, and tokens.
+
+## Verification
+
+The published Git tree was compared against `archive-manifest.tsv` on 3 December 2026. All 37,802 world and recovery paths matched their recorded byte sizes and Git blob IDs; there were no missing files, extras, or mismatches. Verified data commit: `7c92715ced07e91a3478a5f3361093b9f39e1e19`.
 
 ## Restore point
 
-The planned restore is the 27 November 2026 snapshot, `snapshot-2026-11-27-5`, from the four public world repositories. Restoring it will roll world data back to that date. Changes saved after the snapshot may be lost. The server must stay offline until the transfer and checks are complete.
+The planned restore is the 27 November 2026 snapshot, `snapshot-2026-11-27-5`, from the four public world repositories. Restoring it will roll world data back to that date; saved changes after the snapshot may be lost. The snapshot transfer and restore have not started yet.
 
-## Scope and status
-
-This repository contains world saves and the listed pre-cleanup entity files. It does not contain the server's plugin directory, server configuration, credentials, API keys, or tokens.
-
-**Upload status: in progress. Do not use this archive as a restore source until `archive-manifest.tsv` is present and the final status says complete.**
+**Archive status: complete.** This archive preserves the damaged pre-restore state; it is not the clean restore source.
