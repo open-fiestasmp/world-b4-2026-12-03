@@ -3,7 +3,7 @@
   "captured_at": "2026-12-03 12:21:58 Asia/Kolkata",
   "server_stopped_after_save_at": "2026-12-03 12:21:58 Asia/Kolkata",
   "restore_target": "snapshot-2026-11-27-5",
-  "restore_status": "not_started",
+  "restore_status": "complete",
   "upload_status": "complete",
   "upload_completed_at": "2026-12-03 16:27:10 IST",
   "upload_batches": 151,
@@ -61,6 +61,27 @@
     "The earlier CoreProtect rollback stopped after 12 of 652 chunks.",
     "The capture preserves the damaged map before restoring to the older 2026-11-27 snapshot.",
     "The three external entity-chunk files and the entity region file are pre-lag-cleanup copies.",
-    "The archive does not include server configuration, plugins, credentials, API keys, or tokens."
-  ]
+    "The archive does not include server configuration, plugins, credentials, API keys, or tokens.",
+    "The 2026-11-27 snapshot restore completed. All 37,571 restored non-lock files matched the pinned source Git blob IDs; four session.lock files were omitted. Main service startup and listening socket were observed, but no real-client login was verified."
+  ],
+  "restore_status_checked_at": "2026-12-03 17:40:17 IST",
+  "restore_source_commits": {
+    "world": "d0baf81f6d3dbdaafb2f79753e1362a37f476fa7",
+    "world-nether": "19c18898b7db6be1c04c4ec69d8c61197f8f297b",
+    "world-the-end": "18c7a6b1029d30f3648e98643347d1f1444d0a2e",
+    "world-maintaince": "08c941c8722fbfcd938fae176ca4ade4898993c8"
+  },
+  "restore_verification": {
+    "checked_at": "2026-12-03 17:40:17 IST",
+    "files_checked": 37571,
+    "git_blob_mismatches": 0,
+    "result": "pass: every restored non-lock file matched the pinned source Git blob ID; four source session.lock files were intentionally omitted",
+    "restored_saved_bytes": 80176977175
+  },
+  "post_restore_service_check": {
+    "checked_at": "2026-12-03 17:40:17 IST",
+    "main_service": "active; Java process running; TCP 25565 listening",
+    "queue_service": "active",
+    "real_client_login_tested": false
+  }
 }
