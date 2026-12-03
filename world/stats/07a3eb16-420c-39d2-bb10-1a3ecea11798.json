@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "minecraft:killed_by": {
+      "minecraft:skeleton": 1
+    },
+    "minecraft:mined": {
+      "minecraft:glass_pane": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1035,
+      "minecraft:walk_one_cm": 1976,
+      "minecraft:leave_game": 8,
+      "minecraft:damage_taken": 435,
+      "minecraft:play_time": 1247,
+      "minecraft:jump": 23,
+      "minecraft:time_since_death": 797,
+      "minecraft:sprint_one_cm": 4551,
+      "minecraft:open_chest": 8,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:total_world_time": 1247,
+      "minecraft:fly_one_cm": 3891,
+      "minecraft:sneak_time": 3,
+      "minecraft:deaths": 1
+    }
+  },
+  "DataVersion": 4671
+}
