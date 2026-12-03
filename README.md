@@ -1,6 +1,6 @@
 # FiestaSMP world before the 27 Nov restore
 
-This repo keeps the damaged map before FiestaSMP is restored from the latest available clean restore point, `snapshot-2026-11-27-5`.
+This repo preserves the damaged map captured before FiestaSMP was restored from `snapshot-2026-11-27-5`.
 
 ## What happened
 
@@ -24,6 +24,8 @@ The published Git tree was compared against `archive-manifest.tsv` on 3 December
 
 ## Restore point
 
-The planned restore is the 27 November 2026 snapshot, `snapshot-2026-11-27-5`, from the four public world repositories. Restoring it will roll world data back to that date; saved changes after the snapshot may be lost. The snapshot transfer and restore have not started yet.
+The restore used the 27 November 2026 snapshot, `snapshot-2026-11-27-5`, from the four public world repositories. The four source commits are recorded in `capture-metadata.json`.
+
+All 37,571 restored files other than `session.lock` matched their source Git blob IDs, with zero mismatches. The four `session.lock` files were omitted intentionally so the server could create fresh locks. The main service was observed active with its Java process running and TCP 25565 listening at 2026-12-03 17:40:17 IST; the queue service was also active. A real-client login has not been verified.
 
 **Archive status: complete.** This archive preserves the damaged pre-restore state; it is not the clean restore source.
