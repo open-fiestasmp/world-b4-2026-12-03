@@ -3,7 +3,12 @@
   "captured_at": "2026-12-03 12:21:58 Asia/Kolkata",
   "server_stopped_after_save_at": "2026-12-03 12:21:58 Asia/Kolkata",
   "restore_target": "snapshot-2026-11-27-5",
-  "upload_status": "in_progress",
+  "restore_status": "not_started",
+  "upload_status": "complete",
+  "upload_completed_at": "2026-12-03 16:27:10 IST",
+  "upload_batches": 151,
+  "total_files": 37802,
+  "total_bytes": 80529947457,
   "source_directories": [
     {
       "path": "world/",
@@ -27,14 +32,35 @@
     }
   ],
   "pre_cleanup_entity_recovery": [
-    "recovery/pre-lag-cleanup/entities/c.-120.-131.mcc",
-    "recovery/pre-lag-cleanup/entities/c.-119.-132.mcc",
-    "recovery/pre-lag-cleanup/entities/c.-119.-131.mcc",
-    "recovery/pre-lag-cleanup/entities/r.-4.-5.mca"
+    {
+      "path": "recovery/pre-lag-cleanup/entities/c.-120.-131.mcc",
+      "bytes": 1569066
+    },
+    {
+      "path": "recovery/pre-lag-cleanup/entities/c.-119.-132.mcc",
+      "bytes": 6445415
+    },
+    {
+      "path": "recovery/pre-lag-cleanup/entities/c.-119.-131.mcc",
+      "bytes": 8184659
+    },
+    {
+      "path": "recovery/pre-lag-cleanup/entities/r.-4.-5.mca",
+      "bytes": 3350528
+    }
   ],
+  "archive_manifest": {
+    "path": "archive-manifest.tsv",
+    "sha256": "42e9944736d456649f462380b683fcbf4ef6cab8a7bf911331f0a4b8e256dca2",
+    "entries": 37802,
+    "verified_tree_commit": "7c92715ced07e91a3478a5f3361093b9f39e1e19",
+    "checked_at": "2026-12-03 16:27:10 IST",
+    "result": "pass: paths, sizes, and Git blob IDs matched; zero missing, extra, or mismatched files"
+  },
   "notes": [
     "The earlier CoreProtect rollback stopped after 12 of 652 chunks.",
     "The capture preserves the damaged map before restoring to the older 2026-11-27 snapshot.",
-    "The three external entity-chunk files and the entity region file are pre-lag-cleanup copies."
+    "The three external entity-chunk files and the entity region file are pre-lag-cleanup copies.",
+    "The archive does not include server configuration, plugins, credentials, API keys, or tokens."
   ]
 }
